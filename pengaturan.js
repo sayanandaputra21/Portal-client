@@ -8,5 +8,5 @@ const CONFIG_APP = {
     namaVendor: "Attharaz Studio",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo"
+    googleApiKey: "AIzaSyAARIUk-8wN3jIIcmVPYZwfL6ot8hhZPu0"
 };
